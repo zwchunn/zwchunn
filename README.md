@@ -1,4 +1,4 @@
-## 👋 Hi, I’m Wei-Chun Chou (周煒鈞)
+## Hi, I’m Wei-Chun Chou
 
 - Master’s Student at National Chengchi University (NCCU)
 - Financial Engineering Track
